@@ -1,0 +1,40 @@
+/* Default (Desktop First) */
+
+body {
+    margin: 0;
+    display: flex;
+    font-family: Arial, sans-serif;
+}
+
+/* Style both divs */
+.box1, .box2 {
+    flex: 1;
+    padding: 50px;
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Different colors */
+.box1 {
+    background-color: lightcoral;
+}
+
+.box2 {
+    background-color: lightseagreen;
+}
+
+/* ========================= */
+/* MEDIA QUERY (Tablet & Mobile) */
+/* ========================= */
+
+@media (max-width: 768px) {
+    body {
+        flex-direction: column; /* stack vertically */
+    }
+
+    .box1, .box2 {
+        font-size: 1.5rem;
+        padding: 30px;
+    }
+}
